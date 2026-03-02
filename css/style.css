@@ -43,11 +43,11 @@ header {
     min-height: 25rem;
 }
 
-main, #curiosidades, footer {
+main, aside, footer {
     margin-top: 5rem;
 }
 
-article, #curiosidades {
+article, aside{
     margin-left: 3rem; 
     margin-right: 3rem;
 }
@@ -98,6 +98,20 @@ ul li h3::before {
 img {
     height: 100%;
     width: 6rem;
+}
+
+#compartilhe img {
+    height: 100%;
+    width: 3rem;
+}
+
+a {
+    color: var(--cor-caramelo);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }
 
 /*CLASSES*/
